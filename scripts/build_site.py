@@ -3,7 +3,7 @@
 
 index.html is an app shell: a sidebar tree of all pinout pages (every *.html in
 docs/) plus an iframe that shows the selected page. The selection lives in the
-URL hash, e.g. /#mainboard/Bigtreetech/Octopus/Octopus.html.
+URL hash, e.g. /#Mainboards/Bigtreetech/Octopus/Octopus.html.
 """
 import html, json, re, shutil, sys
 from pathlib import Path
