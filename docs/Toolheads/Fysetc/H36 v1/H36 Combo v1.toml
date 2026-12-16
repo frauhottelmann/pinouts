@@ -1,0 +1,553 @@
+[board]
+title = "Fysetc H36 Combo"
+image = "H36_combo_V1_top.png"
+width = 643
+height = 439
+
+[[connector]]
+id = "POWER_IN"
+name = "Power In (XT30 2+2)"
+type = "XT30-2+2"
+x1 = 213
+y1 = 9
+x2 = 393
+y2 = 116
+symbol = "power"
+description = "XT30(2+2): 24V/GND plus USB or CAN data lines (optional)"
+
+  [[connector.pin]]
+  name = "CAN H / D+"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "CAN L / D-"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+  row = 1
+
+  [[connector.pin]]
+  name = "24V"
+  color = "#E74C3C"
+
+[[connector]]
+id = "USB_C"
+name = "USB-C"
+type = "USB-C"
+x1 = 417
+y1 = 25
+x2 = 550
+y2 = 135
+symbol = "usb"
+description = "Connected to the HUB. For firmware upload."
+
+  [[connector.pin]]
+  name = "USB 2.0 (via HUB)"
+
+[[connector]]
+id = "MOTOR"
+name = "MOTOR"
+type = "XH-F"
+x1 = 73
+y1 = 23
+x2 = 183
+y2 = 114
+symbol = "stepper"
+description = "PH2.0-4P stepper output (onboard driver). Pin order not given in the Fysetc pinout."
+
+  [[connector.pin]]
+  name = "Motor 1"
+  color = "#9B59B6"
+
+  [[connector.pin]]
+  name = "Motor 2"
+  color = "#9B59B6"
+
+  [[connector.pin]]
+  name = "Motor 3"
+  color = "#9B59B6"
+
+  [[connector.pin]]
+  name = "Motor 4"
+  color = "#9B59B6"
+
+[[connector]]
+id = "FAN3"
+name = "Fan3"
+type = "XH-F"
+x1 = 183
+y1 = 219
+x2 = 276
+y2 = 274
+symbol = "fan"
+description = "PH2.0, 0.5A max. PA5 switches GND (PWM), PB0 = tacho."
+orientation = 180
+
+  [[connector.pin]]
+  name = "PB0"
+  color = "#9B59B6"
+
+  [[connector.pin]]
+  name = "PA5"
+  color = "#2C3E50"
+
+  [[connector.pin]]
+  name = "24V"
+  color = "#E74C3C"
+
+[[connector]]
+id = "FAN2"
+name = "Fan2"
+type = "PH-F"
+x1 = 107
+y1 = 251
+x2 = 179
+y2 = 308
+symbol = "fan"
+description = "PH2.0-2P, 0.5A max. PB13 switches GND (PWM)."
+orientation = 180
+
+  [[connector.pin]]
+  name = "PB13"
+  color = "#2C3E50"
+
+  [[connector.pin]]
+  name = "24V"
+  color = "#E74C3C"
+
+[[connector]]
+id = "FAN1"
+name = "Fan1"
+type = "PH-F"
+x1 = 11
+y1 = 253
+x2 = 103
+y2 = 308
+symbol = "fan"
+description = "PH2.0-3P, 0.5A max. Voltage (24V/5V) set by FAN1 jumper. PB15 switches GND (PWM), PB14 = tacho."
+orientation = 180
+
+  [[connector.pin]]
+  name = "PB14"
+  color = "#9B59B6"
+
+  [[connector.pin]]
+  name = "PB15"
+  color = "#2C3E50"
+
+  [[connector.pin]]
+  name = "V"
+  color = "#E74C3C"
+
+[[connector]]
+id = "FAN0"
+name = "Fan0"
+type = "PH-F"
+x1 = 11
+y1 = 310
+x2 = 103
+y2 = 363
+symbol = "fan"
+description = "PH2.0-3P, 0.5A max. Voltage (24V/5V) set by FAN0 jumper. PA9 switches GND (PWM), PC6 = tacho."
+orientation = 180
+
+  [[connector.pin]]
+  name = "PC6"
+  color = "#9B59B6"
+
+  [[connector.pin]]
+  name = "PA9"
+  color = "#2C3E50"
+
+  [[connector.pin]]
+  name = "V"
+  color = "#E74C3C"
+
+[[connector]]
+id = "TE0"
+name = "TE0"
+type = "XH-F"
+x1 = 107
+y1 = 310
+x2 = 179
+y2 = 363
+symbol = "thermistor"
+description = "2.2K 0.1% pullup. For 100K thermistor or PT1000."
+orientation = 180
+
+  [[connector.pin]]
+  name = "PA6"
+  color = "#9B59B6"
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+
+[[connector]]
+id = "HE0"
+name = "HE0"
+type = "ST-508"
+x1 = 185
+y1 = 281
+x2 = 276
+y2 = 365
+symbol = "heater"
+description = "KF128-2P, 5A max, Attention: silk screen is wrong"
+
+  [[connector.pin]]
+  name = "PA7"
+  color = "#2C3E50"
+
+  [[connector.pin]]
+  name = "24V"
+  color = "#E74C3C"
+
+[[connector]]
+id = "FAN1_V"
+name = "FAN1 Voltage"
+type = "HDR-254"
+x1 = 9
+y1 = 368
+x2 = 80
+y2 = 391
+symbol = "jumper"
+description = "Jumper selects Fan1 voltage: left = 24V, right = 5V"
+
+  [[connector.pin]]
+  name = "24V"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "FAN1 V"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "5V"
+  color = "#E74C3C"
+
+[[connector]]
+id = "FAN0_V"
+name = "FAN0 Voltage"
+type = "HDR-254"
+x1 = 84
+y1 = 368
+x2 = 155
+y2 = 391
+symbol = "jumper"
+description = "Jumper selects Fan0 voltage: left = 24V, right = 5V"
+
+  [[connector.pin]]
+  name = "24V"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "FAN0 V"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "5V"
+  color = "#E74C3C"
+
+[[connector]]
+id = "IO4"
+name = "IO.4"
+type = "PH-F"
+x1 = 301
+y1 = 208
+x2 = 356
+y2 = 303
+orientation = 270
+symbol = "switch"
+description = "PH2.0-3P, same as IO.0+1"
+
+  [[connector.pin]]
+  name = "24V"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "PB1"
+  color = "#9B59B6"
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+
+[[connector]]
+id = "IO3"
+name = "IO.3"
+type = "PH-F"
+x1 = 278
+y1 = 310
+x2 = 331
+y2 = 402
+orientation = 270
+symbol = "switch"
+description = "PH2.0-3P, same as IO.0+1"
+
+  [[connector.pin]]
+  name = "5V"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "PA10"
+  color = "#9B59B6"
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+
+[[connector]]
+id = "IO2"
+name = "IO.2"
+type = "XH-F"
+x1 = 335
+y1 = 310
+x2 = 391
+y2 = 402
+orientation = 270
+symbol = "led"
+description = "Same as IO.0+1. For RGB by default. Voltage (24V/5V) set by IO jumper block."
+
+  [[connector.pin]]
+  name = "V"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+
+  [[connector.pin]]
+  name = "PA8"
+  color = "#9B59B6"
+
+[[connector]]
+id = "IO01"
+name = "IO.0+1"
+type = "PH-F"
+x1 = 396
+y1 = 310
+x2 = 517
+y2 = 362
+symbol = "switch"
+description = "PH-4P. 3.3V-24V signal input (e.g. endstops) or 5V/24V signal output (e.g. RGB). Voltage set by IO jumper block."
+orientation = 180
+
+  [[connector.pin]]
+  name = "V"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+
+  [[connector.pin]]
+  name = "PA15"
+  color = "#9B59B6"
+
+  [[connector.pin]]
+  name = "PC7"
+  color = "#9B59B6"
+
+[[connector]]
+id = "IO_V"
+name = "IO Voltage Select"
+type = "HDR-254-2R"
+x1 = 396
+y1 = 368
+x2 = 477
+y2 = 414
+symbol = "jumper"
+description = "Top row: IO.0+1 voltage, bottom row: IO.2 voltage. Jumper left = 24V, right = 5V."
+
+  [[connector.pin]]
+  name = "24V"
+  color = "#E74C3C"
+  row = 1
+
+  [[connector.pin]]
+  name = "IO.0+1 V"
+  color = "#E74C3C"
+  row = 1
+
+  [[connector.pin]]
+  name = "5V"
+  color = "#E74C3C"
+  row = 1
+
+  [[connector.pin]]
+  name = "24V"
+  color = "#E74C3C"
+  row = 2
+
+  [[connector.pin]]
+  name = "IO.2 V"
+  color = "#E74C3C"
+  row = 2
+
+  [[connector.pin]]
+  name = "5V"
+  color = "#E74C3C"
+  row = 2
+
+[[connector]]
+id = "USB1"
+name = "USB1"
+type = "XH-F"
+x1 = 519
+y1 = 276
+x2 = 626
+y2 = 320
+symbol = "usb"
+description = "ZH1.5-5P"
+
+  [[connector.pin]]
+  name = "5V"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "D-"
+  color = "#9B59B6"
+
+  [[connector.pin]]
+  name = "D+"
+  color = "#9B59B6"
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+
+[[connector]]
+id = "USB2"
+name = "USB2 / CAN"
+type = "XH-F"
+x1 = 519
+y1 = 321
+x2 = 626
+y2 = 363
+symbol = "can"
+description = "ZH1.5-5P, USB or CAN (optional)"
+
+  [[connector.pin]]
+  name = "5V"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "D- / CAN L"
+  color = "#9B59B6"
+
+  [[connector.pin]]
+  name = "D+ / CAN H"
+  color = "#9B59B6"
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+
+[[connector]]
+id = "EXP_2x6"
+name = "2x6 Header"
+type = "HDR-254-2R"
+x1 = 484
+y1 = 368
+x2 = 626
+y2 = 414
+symbol = "data"
+description = "Expansion header"
+
+  [[connector.pin]]
+  name = "3.3V"
+  color = "#E74C3C"
+  row = 1
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+  row = 1
+
+  [[connector.pin]]
+  name = "PB5"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "PB4"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "PB3"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "PC13"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "5V"
+  color = "#E74C3C"
+  row = 2
+
+  [[connector.pin]]
+  name = "PB6"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+  row = 2
+
+  [[connector.pin]]
+  name = "PD2"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "PD3"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+  row = 2
+
+[[connector]]
+id = "Reset"
+name = "Reset"
+type = "button"
+x1 = 177
+y1 = 183
+x2 = 234
+y2 = 217
+symbol = "button"
+
+  [[connector.pin]]
+  name = "Reset"
+
+[[connector]]
+id = "BOOT0"
+name = "BOOT0"
+type = "button"
+x1 = 501
+y1 = 138
+x2 = 566
+y2 = 194
+symbol = "button"
+
+  [[connector.pin]]
+  name = "BOOT0"
