@@ -1,5 +1,5 @@
 [board]
-title = "Bigtreetech Octopus v1.0"
+title = "Bigtreetech Octopus v1.0 / v1.1"
 image = "bigtreetech-octopus-v11-622584-de.jpg"
 width = 1676
 height = 1024
@@ -8,7 +8,7 @@ theme = "default"
 [[connector]]
 id = "HE 0"
 name = "HE 0"
-type = "ST-254"
+type = "ST-508"
 x1 = 198
 y1 = 873
 x2 = 306
@@ -26,7 +26,7 @@ symbol = "heater"
 [[connector]]
 id = "HE 1"
 name = "HE 1"
-type = "ST-254"
+type = "ST-508"
 x1 = 306
 y1 = 873
 x2 = 414
@@ -44,7 +44,7 @@ symbol = "heater"
 [[connector]]
 id = "HE 2"
 name = "HE 2"
-type = "ST-254"
+type = "ST-508"
 x1 = 414
 y1 = 873
 x2 = 522
@@ -62,7 +62,7 @@ symbol = "heater"
 [[connector]]
 id = "HE 3"
 name = "HE 3"
-type = "ST-254"
+type = "ST-508"
 x1 = 522
 y1 = 873
 x2 = 630
@@ -388,7 +388,7 @@ symbol = "motor"
   color = "#2C3E50"
 
 [[connector]]
-id = "USB2"
+id = "USB_C"
 name = "USB-C"
 type = "USB-C"
 x1 = 1571
@@ -399,7 +399,7 @@ symbol = "usb"
 orientation = 270
 
   [[connector.pin]]
-  name = "USB 2.0"
+  name = "USB 2.0 (D- PA11 / D+ PA12)"
 
 [[connector]]
 id = "FAN0_5V"
@@ -448,10 +448,10 @@ y1 = 907
 x2 = 701
 y2 = 933
 symbol = "power"
-description = "Add jumper for a 24V FAN0. Only add one jumper!"
+description = "Add jumper to run FAN0 at the board input voltage (V-In, 12-24V). Only add one jumper!"
 
   [[connector.pin]]
-  name = "12V"
+  name = "VIN"
   color = "#E74C3C"
 
   [[connector.pin]]
@@ -467,6 +467,7 @@ y1 = 935
 x2 = 702
 y2 = 1017
 orientation = 90
+symbol = "fan"
 
   [[connector.pin]]
   name = "VDC"
@@ -475,3 +476,2515 @@ orientation = 90
   [[connector.pin]]
   name = "PA8"
   color = "#9B59B6"
+
+[[connector]]
+id = "FAN1_5V"
+name = "FAN1 - 5V"
+type = "HDR-254"
+x1 = 712
+y1 = 854
+x2 = 767
+y2 = 881
+symbol = "power"
+description = "Add jumper for a 5V FAN1. Only add one jumper!"
+
+  [[connector.pin]]
+  name = "5V"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "VDC"
+  color = "#E74C3C"
+
+[[connector]]
+id = "FAN1_12V"
+name = "FAN1 - 12V"
+type = "HDR-254"
+x1 = 712
+y1 = 881
+x2 = 767
+y2 = 907
+symbol = "power"
+description = "Add jumper for a 12V FAN1. Only add one jumper!"
+
+  [[connector.pin]]
+  name = "12V"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "VDC"
+  color = "#E74C3C"
+
+[[connector]]
+id = "FAN1_V_IN"
+name = "FAN1 - V-In"
+type = "HDR-254"
+x1 = 712
+y1 = 907
+x2 = 767
+y2 = 933
+symbol = "power"
+description = "Add jumper for a V-In (12-24V) FAN1. Only add one jumper!"
+
+  [[connector.pin]]
+  name = "VIN"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "VDC"
+  color = "#E74C3C"
+
+[[connector]]
+id = "FAN1"
+name = "FAN1"
+type = "XH-F"
+x1 = 703
+y1 = 935
+x2 = 768
+y2 = 1017
+orientation = 90
+symbol = "fan"
+
+  [[connector.pin]]
+  name = "VDC"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "PE5"
+  color = "#9B59B6"
+
+[[connector]]
+id = "FAN2_5V"
+name = "FAN2 - 5V"
+type = "HDR-254"
+x1 = 777
+y1 = 854
+x2 = 832
+y2 = 881
+symbol = "power"
+description = "Add jumper for a 5V FAN2. Only add one jumper!"
+
+  [[connector.pin]]
+  name = "5V"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "VDC"
+  color = "#E74C3C"
+
+[[connector]]
+id = "FAN2_12V"
+name = "FAN2 - 12V"
+type = "HDR-254"
+x1 = 777
+y1 = 881
+x2 = 832
+y2 = 907
+symbol = "power"
+description = "Add jumper for a 12V FAN2. Only add one jumper!"
+
+  [[connector.pin]]
+  name = "12V"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "VDC"
+  color = "#E74C3C"
+
+[[connector]]
+id = "FAN2_V_IN"
+name = "FAN2 - V-In"
+type = "HDR-254"
+x1 = 777
+y1 = 907
+x2 = 832
+y2 = 933
+symbol = "power"
+description = "Add jumper for a V-In (12-24V) FAN2. Only add one jumper!"
+
+  [[connector.pin]]
+  name = "VIN"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "VDC"
+  color = "#E74C3C"
+
+[[connector]]
+id = "FAN2"
+name = "FAN2"
+type = "XH-F"
+x1 = 768
+y1 = 935
+x2 = 833
+y2 = 1017
+orientation = 90
+symbol = "fan"
+
+  [[connector.pin]]
+  name = "VDC"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "PD12"
+  color = "#9B59B6"
+
+[[connector]]
+id = "FAN3_5V"
+name = "FAN3 - 5V"
+type = "HDR-254"
+x1 = 843
+y1 = 854
+x2 = 898
+y2 = 881
+symbol = "power"
+description = "Add jumper for a 5V FAN3. Only add one jumper!"
+
+  [[connector.pin]]
+  name = "5V"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "VDC"
+  color = "#E74C3C"
+
+[[connector]]
+id = "FAN3_12V"
+name = "FAN3 - 12V"
+type = "HDR-254"
+x1 = 843
+y1 = 881
+x2 = 898
+y2 = 907
+symbol = "power"
+description = "Add jumper for a 12V FAN3. Only add one jumper!"
+
+  [[connector.pin]]
+  name = "12V"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "VDC"
+  color = "#E74C3C"
+
+[[connector]]
+id = "FAN3_V_IN"
+name = "FAN3 - V-In"
+type = "HDR-254"
+x1 = 843
+y1 = 907
+x2 = 898
+y2 = 933
+symbol = "power"
+description = "Add jumper for a V-In (12-24V) FAN3. Only add one jumper!"
+
+  [[connector.pin]]
+  name = "VIN"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "VDC"
+  color = "#E74C3C"
+
+[[connector]]
+id = "FAN3"
+name = "FAN3"
+type = "XH-F"
+x1 = 834
+y1 = 935
+x2 = 899
+y2 = 1017
+orientation = 90
+symbol = "fan"
+
+  [[connector.pin]]
+  name = "VDC"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "PD13"
+  color = "#9B59B6"
+
+[[connector]]
+id = "FAN4_5V"
+name = "FAN4 - 5V"
+type = "HDR-254"
+x1 = 908
+y1 = 854
+x2 = 963
+y2 = 881
+symbol = "power"
+description = "Add jumper for a 5V FAN4. Only add one jumper!"
+
+  [[connector.pin]]
+  name = "5V"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "VDC"
+  color = "#E74C3C"
+
+[[connector]]
+id = "FAN4_12V"
+name = "FAN4 - 12V"
+type = "HDR-254"
+x1 = 908
+y1 = 881
+x2 = 963
+y2 = 907
+symbol = "power"
+description = "Add jumper for a 12V FAN4. Only add one jumper!"
+
+  [[connector.pin]]
+  name = "12V"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "VDC"
+  color = "#E74C3C"
+
+[[connector]]
+id = "FAN4_V_IN"
+name = "FAN4 - V-In"
+type = "HDR-254"
+x1 = 908
+y1 = 907
+x2 = 963
+y2 = 933
+symbol = "power"
+description = "Add jumper for a V-In (12-24V) FAN4. Only add one jumper!"
+
+  [[connector.pin]]
+  name = "VIN"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "VDC"
+  color = "#E74C3C"
+
+[[connector]]
+id = "FAN4"
+name = "FAN4"
+type = "XH-F"
+x1 = 899
+y1 = 935
+x2 = 964
+y2 = 1017
+orientation = 90
+symbol = "fan"
+
+  [[connector.pin]]
+  name = "VDC"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "PD14"
+  color = "#9B59B6"
+
+[[connector]]
+id = "FAN5_5V"
+name = "FAN5 - 5V"
+type = "HDR-254"
+x1 = 974
+y1 = 854
+x2 = 1029
+y2 = 881
+symbol = "power"
+description = "Add jumper for a 5V FAN5. Only add one jumper!"
+
+  [[connector.pin]]
+  name = "5V"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "VDC"
+  color = "#E74C3C"
+
+[[connector]]
+id = "FAN5_12V"
+name = "FAN5 - 12V"
+type = "HDR-254"
+x1 = 974
+y1 = 881
+x2 = 1029
+y2 = 907
+symbol = "power"
+description = "Add jumper for a 12V FAN5. Only add one jumper!"
+
+  [[connector.pin]]
+  name = "12V"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "VDC"
+  color = "#E74C3C"
+
+[[connector]]
+id = "FAN5_V_IN"
+name = "FAN5 - V-In"
+type = "HDR-254"
+x1 = 974
+y1 = 907
+x2 = 1029
+y2 = 933
+symbol = "power"
+description = "Add jumper for a V-In (12-24V) FAN5. Only add one jumper!"
+
+  [[connector.pin]]
+  name = "VIN"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "VDC"
+  color = "#E74C3C"
+
+[[connector]]
+id = "FAN5"
+name = "FAN5"
+type = "XH-F"
+x1 = 965
+y1 = 935
+x2 = 1030
+y2 = 1017
+orientation = 90
+symbol = "fan"
+
+  [[connector.pin]]
+  name = "VDC"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "PD15"
+  color = "#9B59B6"
+
+[[connector]]
+id = "FAN6_5V"
+name = "FAN6 - 5V"
+type = "HDR-254"
+x1 = 1039
+y1 = 854
+x2 = 1094
+y2 = 881
+symbol = "power"
+description = "Add jumper for a 5V FAN6. Only add one jumper!"
+
+  [[connector.pin]]
+  name = "5V"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "VDC"
+  color = "#E74C3C"
+
+[[connector]]
+id = "FAN6_12V"
+name = "FAN6 - 12V"
+type = "HDR-254"
+x1 = 1039
+y1 = 881
+x2 = 1094
+y2 = 907
+symbol = "power"
+description = "Add jumper for a 12V FAN6. Only add one jumper!"
+
+  [[connector.pin]]
+  name = "12V"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "VDC"
+  color = "#E74C3C"
+
+[[connector]]
+id = "FAN6_V_IN"
+name = "FAN6 - V-In"
+type = "HDR-254"
+x1 = 1039
+y1 = 907
+x2 = 1094
+y2 = 933
+symbol = "power"
+description = "Add jumper for a V-In (12-24V) FAN6. Only add one jumper!"
+
+  [[connector.pin]]
+  name = "VIN"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "VDC"
+  color = "#E74C3C"
+
+[[connector]]
+id = "FAN6"
+name = "FAN6"
+type = "XH-F"
+x1 = 1030
+y1 = 935
+x2 = 1095
+y2 = 1017
+orientation = 90
+symbol = "fan"
+description = "Always-on fan (not PWM controlled)"
+
+  [[connector.pin]]
+  name = "VDC"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+
+[[connector]]
+id = "FAN7_5V"
+name = "FAN7 - 5V"
+type = "HDR-254"
+x1 = 1105
+y1 = 854
+x2 = 1160
+y2 = 881
+symbol = "power"
+description = "Add jumper for a 5V FAN7. Only add one jumper!"
+
+  [[connector.pin]]
+  name = "5V"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "VDC"
+  color = "#E74C3C"
+
+[[connector]]
+id = "FAN7_12V"
+name = "FAN7 - 12V"
+type = "HDR-254"
+x1 = 1105
+y1 = 881
+x2 = 1160
+y2 = 907
+symbol = "power"
+description = "Add jumper for a 12V FAN7. Only add one jumper!"
+
+  [[connector.pin]]
+  name = "12V"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "VDC"
+  color = "#E74C3C"
+
+[[connector]]
+id = "FAN7_V_IN"
+name = "FAN7 - V-In"
+type = "HDR-254"
+x1 = 1105
+y1 = 907
+x2 = 1160
+y2 = 933
+symbol = "power"
+description = "Add jumper for a V-In (12-24V) FAN7. Only add one jumper!"
+
+  [[connector.pin]]
+  name = "VIN"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "VDC"
+  color = "#E74C3C"
+
+[[connector]]
+id = "FAN7"
+name = "FAN7"
+type = "XH-F"
+x1 = 1096
+y1 = 935
+x2 = 1161
+y2 = 1017
+orientation = 90
+symbol = "fan"
+description = "Always-on fan (not PWM controlled)"
+
+  [[connector.pin]]
+  name = "VDC"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+
+[[connector]]
+id = "TB"
+name = "Thermistor TB"
+type = "XH-F"
+x1 = 1075
+y1 = 620
+x2 = 1140
+y2 = 700
+orientation = 90
+symbol = "thermistor"
+description = "Heated bed thermistor"
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+
+  [[connector.pin]]
+  name = "PF3"
+  color = "#9B59B6"
+
+[[connector]]
+id = "T0"
+name = "Thermistor T0"
+type = "XH-F"
+x1 = 1140
+y1 = 620
+x2 = 1205
+y2 = 700
+orientation = 90
+symbol = "thermistor"
+description = "Hotend thermistor T0"
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+
+  [[connector.pin]]
+  name = "PF4"
+  color = "#9B59B6"
+
+[[connector]]
+id = "T1"
+name = "Thermistor T1"
+type = "XH-F"
+x1 = 1205
+y1 = 620
+x2 = 1270
+y2 = 700
+orientation = 90
+symbol = "thermistor"
+description = "Hotend thermistor T1"
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+
+  [[connector.pin]]
+  name = "PF5"
+  color = "#9B59B6"
+
+[[connector]]
+id = "T2"
+name = "Thermistor T2"
+type = "XH-F"
+x1 = 1270
+y1 = 620
+x2 = 1335
+y2 = 700
+orientation = 90
+symbol = "thermistor"
+description = "Hotend thermistor T2"
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+
+  [[connector.pin]]
+  name = "PF6"
+  color = "#9B59B6"
+
+[[connector]]
+id = "T3"
+name = "Thermistor T3"
+type = "XH-F"
+x1 = 1335
+y1 = 620
+x2 = 1400
+y2 = 700
+orientation = 90
+symbol = "thermistor"
+description = "Hotend thermistor T3"
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+
+  [[connector.pin]]
+  name = "PF7"
+  color = "#9B59B6"
+
+[[connector]]
+id = "STOP_0"
+name = "Endstop 0 (DIAG0)"
+type = "XH-F"
+x1 = 1163
+y1 = 790
+x2 = 1228
+y2 = 900
+orientation = 90
+symbol = "switch"
+description = "Endstop Stop_0. Connected to DRIVER0 DIAG via the Diag jumper (PG6). Remove the Diag jumper when using a physical switch."
+
+  [[connector.pin]]
+  name = "3.3V"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+
+  [[connector.pin]]
+  name = "PG6"
+  color = "#9B59B6"
+
+[[connector]]
+id = "STOP_1"
+name = "Endstop 1 (DIAG1)"
+type = "XH-F"
+x1 = 1228
+y1 = 790
+x2 = 1293
+y2 = 900
+orientation = 90
+symbol = "switch"
+description = "Endstop Stop_1. Connected to DRIVER1 DIAG via the Diag jumper (PG9). Remove the Diag jumper when using a physical switch."
+
+  [[connector.pin]]
+  name = "3.3V"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+
+  [[connector.pin]]
+  name = "PG9"
+  color = "#9B59B6"
+
+[[connector]]
+id = "STOP_2"
+name = "Endstop 2 (DIAG2)"
+type = "XH-F"
+x1 = 1293
+y1 = 790
+x2 = 1358
+y2 = 900
+orientation = 90
+symbol = "switch"
+description = "Endstop Stop_2. Connected to DRIVER2 DIAG via the Diag jumper (PG10). Remove the Diag jumper when using a physical switch."
+
+  [[connector.pin]]
+  name = "3.3V"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+
+  [[connector.pin]]
+  name = "PG10"
+  color = "#9B59B6"
+
+[[connector]]
+id = "STOP_3"
+name = "Endstop 3 (DIAG3)"
+type = "XH-F"
+x1 = 1358
+y1 = 790
+x2 = 1423
+y2 = 900
+orientation = 90
+symbol = "switch"
+description = "Endstop Stop_3. Connected to DRIVER3 DIAG via the Diag jumper (PG11). Remove the Diag jumper when using a physical switch."
+
+  [[connector.pin]]
+  name = "3.3V"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+
+  [[connector.pin]]
+  name = "PG11"
+  color = "#9B59B6"
+
+[[connector]]
+id = "STOP_4"
+name = "Endstop 4 (DIAG4)"
+type = "XH-F"
+x1 = 1163
+y1 = 902
+x2 = 1228
+y2 = 1020
+orientation = 90
+symbol = "switch"
+description = "Endstop Stop_4. Connected to DRIVER4 DIAG via the Diag jumper (PG12). Remove the Diag jumper when using a physical switch."
+
+  [[connector.pin]]
+  name = "3.3V"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+
+  [[connector.pin]]
+  name = "PG12"
+  color = "#9B59B6"
+
+[[connector]]
+id = "STOP_5"
+name = "Endstop 5 (DIAG5)"
+type = "XH-F"
+x1 = 1228
+y1 = 902
+x2 = 1293
+y2 = 1020
+orientation = 90
+symbol = "switch"
+description = "Endstop Stop_5. Connected to DRIVER5 DIAG via the Diag jumper (PG13). Remove the Diag jumper when using a physical switch."
+
+  [[connector.pin]]
+  name = "3.3V"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+
+  [[connector.pin]]
+  name = "PG13"
+  color = "#9B59B6"
+
+[[connector]]
+id = "STOP_6"
+name = "Endstop 6 (DIAG6)"
+type = "XH-F"
+x1 = 1293
+y1 = 902
+x2 = 1358
+y2 = 1020
+orientation = 90
+symbol = "switch"
+description = "Endstop Stop_6. Connected to DRIVER6 DIAG via the Diag jumper (PG14). Remove the Diag jumper when using a physical switch."
+
+  [[connector.pin]]
+  name = "3.3V"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+
+  [[connector.pin]]
+  name = "PG14"
+  color = "#9B59B6"
+
+[[connector]]
+id = "STOP_7"
+name = "Endstop 7 (DIAG7)"
+type = "XH-F"
+x1 = 1358
+y1 = 902
+x2 = 1423
+y2 = 1020
+orientation = 90
+symbol = "switch"
+description = "Endstop Stop_7. Connected to DRIVER7 DIAG via the Diag jumper (PG15). Remove the Diag jumper when using a physical switch."
+
+  [[connector.pin]]
+  name = "3.3V"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+
+  [[connector.pin]]
+  name = "PG15"
+  color = "#9B59B6"
+
+[[connector]]
+id = "DIAG_JUMPER"
+name = "Diag Jumper Block"
+type = "HDR-254-2R"
+x1 = 1195
+y1 = 735
+x2 = 1405
+y2 = 782
+symbol = "jumper"
+description = "Place a jumper to route the driver DIAG pin to the endstop input (sensorless homing)."
+
+  [[connector.pin]]
+  name = "DIAG0"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "DIAG1"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "DIAG2"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "DIAG3"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "DIAG4"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "DIAG5"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "DIAG6"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "DIAG7"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "PG6"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "PG9"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "PG10"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "PG11"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "PG12"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "PG13"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "PG14"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "PG15"
+  color = "#9B59B6"
+  row = 2
+
+[[connector]]
+id = "PROBE_V"
+name = "Probe Voltage Select"
+type = "HDR-254-2R"
+x1 = 1470
+y1 = 890
+x2 = 1560
+y2 = 935
+symbol = "jumper"
+description = "Probe supply voltage. Only one jumper! PB7 is NOT 5V tolerant (3.6V max)."
+
+  [[connector.pin]]
+  name = "VIN"
+  color = "#E74C3C"
+  row = 1
+
+  [[connector.pin]]
+  name = "12V"
+  color = "#E74C3C"
+  row = 1
+
+  [[connector.pin]]
+  name = "5V"
+  color = "#E74C3C"
+  row = 1
+
+  [[connector.pin]]
+  name = "VPROBE"
+  color = "#E74C3C"
+  row = 2
+
+  [[connector.pin]]
+  name = "VPROBE"
+  color = "#E74C3C"
+  row = 2
+
+  [[connector.pin]]
+  name = "VPROBE"
+  color = "#E74C3C"
+  row = 2
+
+[[connector]]
+id = "PROBE"
+name = "Probe"
+type = "XH-F"
+x1 = 1440
+y1 = 965
+x2 = 1530
+y2 = 1020
+symbol = "switch"
+description = "Inductive probe. PB7 shared with BLTouch, use only one. Enable pull-down in firmware; NPN probes need an external 4k7 pull-up."
+
+  [[connector.pin]]
+  name = "VPROBE"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+
+  [[connector.pin]]
+  name = "PB7"
+  color = "#9B59B6"
+
+[[connector]]
+id = "BLTOUCH"
+name = "BLTouch"
+type = "HDR-254"
+x1 = 1522
+y1 = 8
+x2 = 1562
+y2 = 150
+orientation = 90
+symbol = "servo"
+description = "PB6 = servo, PB7 = probe signal (shared with PROBE). Do not use both."
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+
+  [[connector.pin]]
+  name = "5V"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "PB6"
+  color = "#9B59B6"
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+
+  [[connector.pin]]
+  name = "PB7"
+  color = "#9B59B6"
+
+[[connector]]
+id = "EXP1"
+name = "EXP1"
+type = "HDR-254-2R"
+x1 = 1202
+y1 = 315
+x2 = 1298
+y2 = 520
+orientation = 90
+symbol = "data"
+description = "LCD EXP1. PE8 beeper, PE7 encoder button."
+
+  [[connector.pin]]
+  name = "PE8"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "PE9"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "PE12"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "PE14"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+  row = 1
+
+  [[connector.pin]]
+  name = "PE7"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "PE10"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "PE13"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "PE15"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "5V"
+  color = "#E74C3C"
+  row = 2
+
+[[connector]]
+id = "EXP2"
+name = "EXP2"
+type = "HDR-254-2R"
+x1 = 1302
+y1 = 315
+x2 = 1398
+y2 = 520
+orientation = 90
+symbol = "data"
+description = "LCD EXP2 = hardware SPI1 (MISO PA6, SCK PA5, MOSI PA7, SS PA4). Shared with the stepper SPI bus."
+
+  [[connector.pin]]
+  name = "PA6"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "PB1"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "PB2"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "PC15"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+  row = 1
+
+  [[connector.pin]]
+  name = "PA5"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "PA4"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "PA7"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "RESET"
+  color = "#F39C12"
+  row = 2
+
+  [[connector.pin]]
+  name = "PC5"
+  color = "#9B59B6"
+  row = 2
+
+[[connector]]
+id = "TFT"
+name = "TFT (USART1)"
+type = "HDR-254"
+x1 = 1462
+y1 = 8
+x2 = 1505
+y2 = 148
+orientation = 90
+symbol = "uart"
+description = "TFT serial port: PA10 = RX1, PA9 = TX1"
+
+  [[connector.pin]]
+  name = "RST"
+  color = "#F39C12"
+
+  [[connector.pin]]
+  name = "PA10"
+  color = "#9B59B6"
+
+  [[connector.pin]]
+  name = "PA9"
+  color = "#9B59B6"
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+
+  [[connector.pin]]
+  name = "5V"
+  color = "#E74C3C"
+
+[[connector]]
+id = "RPI"
+name = "Raspberry Pi"
+type = "HDR-254-2R"
+x1 = 1462
+y1 = 160
+x2 = 1512
+y2 = 305
+orientation = 90
+symbol = "uart"
+description = "Raspberry Pi power + UART2: PD6 = RX2, PD5 = TX2"
+
+  [[connector.pin]]
+  name = "5V"
+  color = "#E74C3C"
+  row = 1
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+  row = 1
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+  row = 1
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+  row = 1
+
+  [[connector.pin]]
+  name = "PD6"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "5V"
+  color = "#E74C3C"
+  row = 2
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+  row = 2
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+  row = 2
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+  row = 2
+
+  [[connector.pin]]
+  name = "PD5"
+  color = "#9B59B6"
+  row = 2
+
+[[connector]]
+id = "I2C"
+name = "I2C"
+type = "HDR-254-2R"
+x1 = 1517
+y1 = 195
+x2 = 1567
+y2 = 295
+orientation = 90
+symbol = "i2c"
+description = "I2C1: PB8 = SCL, PB9 = SDA"
+
+  [[connector.pin]]
+  name = "PB8"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "PB9"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+  row = 1
+
+  [[connector.pin]]
+  name = "3.3V"
+  color = "#E74C3C"
+  row = 1
+
+  [[connector.pin]]
+  name = "PB8"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "PB9"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+  row = 2
+
+  [[connector.pin]]
+  name = "3.3V"
+  color = "#E74C3C"
+  row = 2
+
+[[connector]]
+id = "SPI3"
+name = "SPI3"
+type = "HDR-254-2R"
+x1 = 767
+y1 = 692
+x2 = 897
+y2 = 737
+symbol = "spi"
+description = "SPI3: PB5 = MOSI, PB4 = MISO, PB3 = SCK, PA15 = CS"
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+  row = 1
+
+  [[connector.pin]]
+  name = "PB4"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "PB3"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+  row = 1
+
+  [[connector.pin]]
+  name = "5V"
+  color = "#E74C3C"
+  row = 1
+
+  [[connector.pin]]
+  name = "3.3V"
+  color = "#E74C3C"
+  row = 2
+
+  [[connector.pin]]
+  name = "PB5"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "PA15"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+  row = 2
+
+  [[connector.pin]]
+  name = "5V"
+  color = "#E74C3C"
+  row = 2
+
+[[connector]]
+id = "SWD"
+name = "SWD"
+type = "HDR-254"
+x1 = 940
+y1 = 662
+x2 = 1070
+y2 = 690
+symbol = "data"
+description = "Debug: PA13 = SWDIO, PA14 = SWCLK"
+
+  [[connector.pin]]
+  name = "3.3V"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "PA13"
+  color = "#9B59B6"
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+
+  [[connector.pin]]
+  name = "PA14"
+  color = "#9B59B6"
+
+  [[connector.pin]]
+  name = "RESET"
+  color = "#F39C12"
+
+[[connector]]
+id = "WIFI_1"
+name = "WiFi Socket (row 1)"
+type = "HDR-254"
+x1 = 1400
+y1 = 307
+x2 = 1615
+y2 = 345
+symbol = "data"
+description = "ESP8266 / ESP-07 module. PC3 = MOSI2, PC2 = MISO2, PB13 = SCK2"
+
+  [[connector.pin]]
+  name = "3.3V"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "PC3"
+  color = "#9B59B6"
+
+  [[connector.pin]]
+  name = "PC2"
+  color = "#9B59B6"
+
+  [[connector.pin]]
+  name = "PB13"
+  color = "#9B59B6"
+
+  [[connector.pin]]
+  name = "NC"
+  color = "#95A5A6"
+
+  [[connector.pin]]
+  name = "PG8"
+  color = "#9B59B6"
+
+  [[connector.pin]]
+  name = "NC"
+  color = "#95A5A6"
+
+  [[connector.pin]]
+  name = "PG7"
+  color = "#9B59B6"
+
+[[connector]]
+id = "WIFI_2"
+name = "WiFi Socket (row 2)"
+type = "HDR-254"
+x1 = 1400
+y1 = 525
+x2 = 1615
+y2 = 560
+symbol = "data"
+description = "ESP8266 / ESP-07 module. PB12 = CS2, PD8 = TX3, PD9 = RX3"
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+
+  [[connector.pin]]
+  name = "PB12"
+  color = "#9B59B6"
+
+  [[connector.pin]]
+  name = "NC"
+  color = "#95A5A6"
+
+  [[connector.pin]]
+  name = "PD7"
+  color = "#9B59B6"
+
+  [[connector.pin]]
+  name = "PD10"
+  color = "#9B59B6"
+
+  [[connector.pin]]
+  name = "NC"
+  color = "#95A5A6"
+
+  [[connector.pin]]
+  name = "PD8"
+  color = "#9B59B6"
+
+  [[connector.pin]]
+  name = "PD9"
+  color = "#9B59B6"
+
+[[connector]]
+id = "RGB"
+name = "RGB LED"
+type = "HDR-254"
+x1 = 1083
+y1 = 820
+x2 = 1160
+y2 = 850
+symbol = "led"
+description = "NeoPixel data PB0. For many LEDs use a separate 5V PSU with shared GND, plus 100 Ohm resistor and 1000uF capacitor."
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+
+  [[connector.pin]]
+  name = "PB0"
+  color = "#9B59B6"
+
+  [[connector.pin]]
+  name = "5V"
+  color = "#E74C3C"
+
+[[connector]]
+id = "PWR_DET"
+name = "Power Detect"
+type = "XH-F"
+x1 = 667
+y1 = 635
+x2 = 727
+y2 = 737
+orientation = 90
+symbol = "power"
+description = "Power loss detection module input"
+
+  [[connector.pin]]
+  name = "3.3V"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+
+  [[connector.pin]]
+  name = "PC0"
+  color = "#9B59B6"
+
+[[connector]]
+id = "PS_ON"
+name = "PS_ON"
+type = "XH-F"
+x1 = 1135
+y1 = 447
+x2 = 1200
+y2 = 522
+orientation = 90
+symbol = "power"
+description = "Relay / PSU control (auto power off)"
+
+  [[connector.pin]]
+  name = "PE11"
+  color = "#9B59B6"
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+
+[[connector]]
+id = "PT100"
+name = "PT100"
+type = "XH-F"
+x1 = 1100
+y1 = 720
+x2 = 1160
+y2 = 810
+orientation = 90
+symbol = "thermistor"
+description = "PT100 via INA826 amplifier to PF8. The INA826AIDR (U2, SOP-8) is NOT populated by default and must be soldered on."
+
+  [[connector.pin]]
+  name = "PT100+"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "PT100-"
+  color = "#9B59B6"
+
+[[connector]]
+id = "BOOT0"
+name = "BOOT0"
+type = "HDR-254"
+x1 = 1105
+y1 = 322
+x2 = 1155
+y2 = 352
+symbol = "jumper"
+description = "Jumper to enter the STM32 DFU bootloader"
+
+  [[connector.pin]]
+  name = "BOOT0"
+  color = "#F39C12"
+
+  [[connector.pin]]
+  name = "3.3V"
+  color = "#E74C3C"
+
+[[connector]]
+id = "PWR_SEL"
+name = "Power Selection"
+type = "HDR-254"
+x1 = 582
+y1 = 588
+x2 = 637
+y2 = 618
+symbol = "jumper"
+description = "Jumper set: board logic is powered from USB-C. Remove when powered from POWER IN."
+
+  [[connector.pin]]
+  name = "USB 5V"
+  color = "#9B59B6"
+
+  [[connector.pin]]
+  name = "5V"
+  color = "#E74C3C"
+
+[[connector]]
+id = "SD"
+name = "MicroSD Card"
+type = "none"
+x1 = 1520
+y1 = 375
+x2 = 1645
+y2 = 500
+symbol = "data"
+description = "SDIO card slot"
+
+  [[connector.pin]]
+  name = "D0 PC8"
+  color = "#9B59B6"
+
+  [[connector.pin]]
+  name = "D1 PC9"
+  color = "#9B59B6"
+
+  [[connector.pin]]
+  name = "D2 PC10"
+  color = "#9B59B6"
+
+  [[connector.pin]]
+  name = "D3 PC11"
+  color = "#9B59B6"
+
+  [[connector.pin]]
+  name = "CMD PD2"
+  color = "#9B59B6"
+
+  [[connector.pin]]
+  name = "CLK PC12"
+  color = "#9B59B6"
+
+  [[connector.pin]]
+  name = "DET PC14"
+  color = "#9B59B6"
+
+[[connector]]
+id = "USB_A"
+name = "USB-A (Flash drive)"
+type = "none"
+x1 = 1515
+y1 = 565
+x2 = 1676
+y2 = 720
+symbol = "usb"
+description = "USB host for flash drives (Marlin)"
+
+  [[connector.pin]]
+  name = "5V"
+  color = "#E74C3C"
+
+  [[connector.pin]]
+  name = "PB14 D-"
+  color = "#9B59B6"
+
+  [[connector.pin]]
+  name = "PB15 D+"
+  color = "#9B59B6"
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+
+[[connector]]
+id = "CAN"
+name = "CAN Bus (RJ11)"
+type = "none"
+x1 = 1465
+y1 = 740
+x2 = 1660
+y2 = 890
+symbol = "data"
+description = "CAN via on-board transceiver (PD0 = RX, PD1 = TX) [NC NC CAN-L CAN-H NC NC]"
+
+  [[connector.pin]]
+  name = "NC"
+
+  [[connector.pin]]
+  name = "NC"
+
+  [[connector.pin]]
+  name = "CAN L RX PD0"
+  color = "#9B59B6"
+
+  [[connector.pin]]
+  name = "CAN H TX PD1"
+  color = "#9B59B6"
+
+  [[connector.pin]]
+  name = "NC"
+
+  [[connector.pin]]
+  name = "NC"
+
+[[connector]]
+id = "DRIVER0"
+name = "Driver 0"
+type = "STEPSTICK-F"
+x1 = 195
+y1 = 88
+x2 = 350
+y2 = 305
+orientation = 90
+symbol = "stepper"
+description = "EN PF14, STEP PF13, DIR PF12, CS/UART PC4. SPI: MOSI PA7, MISO PA6, SCK PA5."
+
+  [[connector.pin]]
+  name = "EN PF14"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "MS1"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "MS2"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "MS3"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "CS/UART PC4"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "CS/UART PC4"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "STEP PF13"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "DIR PF12"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "VM"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+  row = 2
+
+  [[connector.pin]]
+  name = "2B"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "2A"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "1A"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "1B"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "VIO"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+  row = 2
+
+  [[connector.pin]]
+  name = "INDEX"
+  color = "#9B59B6"
+  row = 3
+
+  [[connector.pin]]
+  name = "DIAG -> PG6"
+  color = "#9B59B6"
+  row = 3
+
+[[connector]]
+id = "DRIVER1"
+name = "Driver 1"
+type = "STEPSTICK-F"
+x1 = 353
+y1 = 88
+x2 = 508
+y2 = 305
+orientation = 90
+symbol = "stepper"
+description = "EN PF15, STEP PG0, DIR PG1, CS/UART PD11. SPI: MOSI PA7, MISO PA6, SCK PA5."
+
+  [[connector.pin]]
+  name = "EN PF15"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "MS1"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "MS2"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "MS3"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "CS/UART PD11"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "CS/UART PD11"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "STEP PG0"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "DIR PG1"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "VM"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+  row = 2
+
+  [[connector.pin]]
+  name = "2B"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "2A"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "1A"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "1B"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "VIO"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+  row = 2
+
+  [[connector.pin]]
+  name = "INDEX"
+  color = "#9B59B6"
+  row = 3
+
+  [[connector.pin]]
+  name = "DIAG -> PG9"
+  color = "#9B59B6"
+  row = 3
+
+[[connector]]
+id = "DRIVER2"
+name = "Driver 2"
+type = "STEPSTICK-F"
+x1 = 511
+y1 = 88
+x2 = 666
+y2 = 305
+orientation = 90
+symbol = "stepper"
+description = "EN PG5, STEP PF11, DIR PG3, CS/UART PC6. SPI: MOSI PA7, MISO PA6, SCK PA5. Also drives MOTOR2_2 (Z sockets in parallel)."
+
+  [[connector.pin]]
+  name = "EN PG5"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "MS1"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "MS2"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "MS3"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "CS/UART PC6"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "CS/UART PC6"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "STEP PF11"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "DIR PG3"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "VM"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+  row = 2
+
+  [[connector.pin]]
+  name = "2B"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "2A"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "1A"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "1B"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "VIO"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+  row = 2
+
+  [[connector.pin]]
+  name = "INDEX"
+  color = "#9B59B6"
+  row = 3
+
+  [[connector.pin]]
+  name = "DIAG -> PG10"
+  color = "#9B59B6"
+  row = 3
+
+[[connector]]
+id = "DRIVER3"
+name = "Driver 3"
+type = "STEPSTICK-F"
+x1 = 669
+y1 = 88
+x2 = 824
+y2 = 305
+orientation = 90
+symbol = "stepper"
+description = "EN PA0, STEP PG4, DIR PC1, CS/UART PC7. SPI: MOSI PA7, MISO PA6, SCK PA5."
+
+  [[connector.pin]]
+  name = "EN PA0"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "MS1"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "MS2"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "MS3"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "CS/UART PC7"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "CS/UART PC7"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "STEP PG4"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "DIR PC1"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "VM"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+  row = 2
+
+  [[connector.pin]]
+  name = "2B"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "2A"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "1A"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "1B"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "VIO"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+  row = 2
+
+  [[connector.pin]]
+  name = "INDEX"
+  color = "#9B59B6"
+  row = 3
+
+  [[connector.pin]]
+  name = "DIAG -> PG11"
+  color = "#9B59B6"
+  row = 3
+
+[[connector]]
+id = "DRIVER4"
+name = "Driver 4"
+type = "STEPSTICK-F"
+x1 = 827
+y1 = 88
+x2 = 982
+y2 = 305
+orientation = 90
+symbol = "stepper"
+description = "EN PG2, STEP PF9, DIR PF10, CS/UART PF2. SPI: MOSI PA7, MISO PA6, SCK PA5."
+
+  [[connector.pin]]
+  name = "EN PG2"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "MS1"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "MS2"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "MS3"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "CS/UART PF2"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "CS/UART PF2"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "STEP PF9"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "DIR PF10"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "VM"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+  row = 2
+
+  [[connector.pin]]
+  name = "2B"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "2A"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "1A"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "1B"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "VIO"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+  row = 2
+
+  [[connector.pin]]
+  name = "INDEX"
+  color = "#9B59B6"
+  row = 3
+
+  [[connector.pin]]
+  name = "DIAG -> PG12"
+  color = "#9B59B6"
+  row = 3
+
+[[connector]]
+id = "DRIVER5"
+name = "Driver 5"
+type = "STEPSTICK-F"
+x1 = 985
+y1 = 88
+x2 = 1140
+y2 = 305
+orientation = 90
+symbol = "stepper"
+description = "EN PF1, STEP PC13, DIR PF0, CS/UART PE4. SPI: MOSI PA7, MISO PA6, SCK PA5."
+
+  [[connector.pin]]
+  name = "EN PF1"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "MS1"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "MS2"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "MS3"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "CS/UART PE4"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "CS/UART PE4"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "STEP PC13"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "DIR PF0"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "VM"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+  row = 2
+
+  [[connector.pin]]
+  name = "2B"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "2A"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "1A"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "1B"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "VIO"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+  row = 2
+
+  [[connector.pin]]
+  name = "INDEX"
+  color = "#9B59B6"
+  row = 3
+
+  [[connector.pin]]
+  name = "DIAG -> PG13"
+  color = "#9B59B6"
+  row = 3
+
+[[connector]]
+id = "DRIVER6"
+name = "Driver 6"
+type = "STEPSTICK-F"
+x1 = 1143
+y1 = 88
+x2 = 1298
+y2 = 305
+orientation = 90
+symbol = "stepper"
+description = "EN PD4, STEP PE2, DIR PE3, CS/UART PE1. SPI: MOSI PA7, MISO PA6, SCK PA5."
+
+  [[connector.pin]]
+  name = "EN PD4"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "MS1"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "MS2"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "MS3"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "CS/UART PE1"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "CS/UART PE1"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "STEP PE2"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "DIR PE3"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "VM"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+  row = 2
+
+  [[connector.pin]]
+  name = "2B"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "2A"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "1A"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "1B"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "VIO"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+  row = 2
+
+  [[connector.pin]]
+  name = "INDEX"
+  color = "#9B59B6"
+  row = 3
+
+  [[connector.pin]]
+  name = "DIAG -> PG14"
+  color = "#9B59B6"
+  row = 3
+
+[[connector]]
+id = "DRIVER7"
+name = "Driver 7"
+type = "STEPSTICK-F"
+x1 = 1301
+y1 = 88
+x2 = 1456
+y2 = 305
+orientation = 90
+symbol = "stepper"
+description = "EN PE0, STEP PE6, DIR PA14, CS/UART PD3. SPI: MOSI PA7, MISO PA6, SCK PA5."
+
+  [[connector.pin]]
+  name = "EN PE0"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "MS1"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "MS2"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "MS3"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "CS/UART PD3"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "CS/UART PD3"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "STEP PE6"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "DIR PA14"
+  color = "#9B59B6"
+  row = 1
+
+  [[connector.pin]]
+  name = "VM"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+  row = 2
+
+  [[connector.pin]]
+  name = "2B"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "2A"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "1A"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "1B"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "VIO"
+  color = "#9B59B6"
+  row = 2
+
+  [[connector.pin]]
+  name = "GND"
+  color = "#2C3E50"
+  row = 2
+
+  [[connector.pin]]
+  name = "INDEX"
+  color = "#9B59B6"
+  row = 3
+
+  [[connector.pin]]
+  name = "DIAG -> PG15"
+  color = "#9B59B6"
+  row = 3
+
+[[connector]]
+id = "Reset"
+name = "Reset"
+type = "button"
+x1 = 1603
+y1 = 111
+x2 = 1655
+y2 = 162
+symbol = "button"
+
+  [[connector.pin]]
+  name = "Reset"
